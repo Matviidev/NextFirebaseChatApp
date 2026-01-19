@@ -1,7 +1,7 @@
-'use client';
+"use client";
 
-import { ROUTES } from '@/lib/routes-config';
-import { useRouter } from 'next/navigation';
+import { ROUTES } from "@/config/routesConfig";
+import { useRouter } from "next/navigation";
 
 export default function Home() {
   const router = useRouter();
