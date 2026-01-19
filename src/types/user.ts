@@ -1,0 +1,7 @@
+export interface User {
+  uid: string;
+  name: string;
+  email: string;
+  avatarUrl?: string;
+  createdAt?: number;
+}
