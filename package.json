@@ -14,7 +14,7 @@
     "dayjs": "^1.11.18",
     "emoji-picker-react": "^4.13.3",
     "firebase": "^12.3.0",
-    "next": "15.5.4",
+    "next": "16.1.4",
     "random-avatar-generator": "^2.0.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
